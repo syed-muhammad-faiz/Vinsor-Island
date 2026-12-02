@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <SupportedOSPlatformVersion>10.0.19041.0</SupportedOSPlatformVersion>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>..\..\assets\icons\vinsor.ico</ApplicationIcon>
+    <AssemblyName>VinsorIsland</AssemblyName>
+    <RootNamespace>VinsorIsland.App</RootNamespace>
+    <StartupObject>VinsorIsland.App.Program</StartupObject>
+    <SelfContained>false</SelfContained>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\VinsorIsland.Core\VinsorIsland.Core.csproj" />
+    <ProjectReference Include="..\VinsorIsland.UI\VinsorIsland.UI.csproj" />
+    <ProjectReference Include="..\VinsorIsland.Services\VinsorIsland.Services.csproj" />
+    <ProjectReference Include="..\VinsorIsland.Settings\VinsorIsland.Settings.csproj" />
+    <ProjectReference Include="..\VinsorIsland.Infrastructure\VinsorIsland.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

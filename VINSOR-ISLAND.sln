@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{25A9AA84-11E8-40D5-8039-8B42A701BBEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VinsorIsland.Core", "src\VinsorIsland.Core\VinsorIsland.Core.csproj", "{EECC2602-3CD4-4743-AD88-AFEFEC89A459}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VinsorIsland.Infrastructure", "src\VinsorIsland.Infrastructure\VinsorIsland.Infrastructure.csproj", "{E6804347-C790-415E-AC2D-7ABCF4574486}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VinsorIsland.Settings", "src\VinsorIsland.Settings\VinsorIsland.Settings.csproj", "{AE5609F3-4495-4AC8-8A94-FF26B029546C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VinsorIsland.Services", "src\VinsorIsland.Services\VinsorIsland.Services.csproj", "{17A67996-8A1D-4F3D-AE5A-F9387E9A73D0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VinsorIsland.UI", "src\VinsorIsland.UI\VinsorIsland.UI.csproj", "{39AE0289-25CE-405C-9129-2D1A60130274}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VinsorIsland.App", "src\VinsorIsland.App\VinsorIsland.App.csproj", "{FEC445D2-D70C-47FD-855F-D93879AA9DCB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EECC2602-3CD4-4743-AD88-AFEFEC89A459}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EECC2602-3CD4-4743-AD88-AFEFEC89A459}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EECC2602-3CD4-4743-AD88-AFEFEC89A459}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EECC2602-3CD4-4743-AD88-AFEFEC89A459}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6804347-C790-415E-AC2D-7ABCF4574486}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6804347-C790-415E-AC2D-7ABCF4574486}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6804347-C790-415E-AC2D-7ABCF4574486}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6804347-C790-415E-AC2D-7ABCF4574486}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AE5609F3-4495-4AC8-8A94-FF26B029546C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AE5609F3-4495-4AC8-8A94-FF26B029546C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AE5609F3-4495-4AC8-8A94-FF26B029546C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AE5609F3-4495-4AC8-8A94-FF26B029546C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17A67996-8A1D-4F3D-AE5A-F9387E9A73D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17A67996-8A1D-4F3D-AE5A-F9387E9A73D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17A67996-8A1D-4F3D-AE5A-F9387E9A73D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17A67996-8A1D-4F3D-AE5A-F9387E9A73D0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{39AE0289-25CE-405C-9129-2D1A60130274}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{39AE0289-25CE-405C-9129-2D1A60130274}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{39AE0289-25CE-405C-9129-2D1A60130274}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{39AE0289-25CE-405C-9129-2D1A60130274}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FEC445D2-D70C-47FD-855F-D93879AA9DCB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEC445D2-D70C-47FD-855F-D93879AA9DCB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEC445D2-D70C-47FD-855F-D93879AA9DCB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEC445D2-D70C-47FD-855F-D93879AA9DCB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EECC2602-3CD4-4743-AD88-AFEFEC89A459} = {25A9AA84-11E8-40D5-8039-8B42A701BBEE}
+		{E6804347-C790-415E-AC2D-7ABCF4574486} = {25A9AA84-11E8-40D5-8039-8B42A701BBEE}
+		{AE5609F3-4495-4AC8-8A94-FF26B029546C} = {25A9AA84-11E8-40D5-8039-8B42A701BBEE}
+		{17A67996-8A1D-4F3D-AE5A-F9387E9A73D0} = {25A9AA84-11E8-40D5-8039-8B42A701BBEE}
+		{39AE0289-25CE-405C-9129-2D1A60130274} = {25A9AA84-11E8-40D5-8039-8B42A701BBEE}
+		{FEC445D2-D70C-47FD-855F-D93879AA9DCB} = {25A9AA84-11E8-40D5-8039-8B42A701BBEE}
+	EndGlobalSection
+EndGlobal

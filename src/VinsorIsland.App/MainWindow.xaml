@@ -1,0 +1,109 @@
+<Window x:Class="VinsorIsland.App.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="VINSOR Island"
+        Width="1000" Height="640"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ShowInTaskbar="False"
+        ShowActivated="False"
+        Topmost="True"
+        ResizeMode="NoResize"
+        WindowStartupLocation="Manual"
+        UseLayoutRounding="True"
+        SnapsToDevicePixels="True"
+        TextOptions.TextFormattingMode="Display"
+        TextOptions.TextRenderingMode="Grayscale"
+        FontFamily="{DynamicResource UiFont}">
+
+    <Grid x:Name="RootGrid" Background="Transparent">
+        <Grid x:Name="IslandHost"
+              Width="300" Height="42"
+              HorizontalAlignment="Center"
+              VerticalAlignment="Top"
+              Margin="0,34,0,0"
+              RenderTransformOrigin="0.5,0.5"
+              MouseEnter="OnIslandMouseEnter"
+              MouseLeave="OnIslandMouseLeave"
+              PreviewMouseLeftButtonDown="OnIslandMouseDown">
+
+            <Grid.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform x:Name="HostScale" ScaleX="1" ScaleY="1" />
+                    <TranslateTransform x:Name="HostTranslate" />
+                </TransformGroup>
+            </Grid.RenderTransform>
+
+            <!-- Soft halo drawn as concentric rounded-rect strokes: no pixel blur, so it
+                 costs nothing during morphs and never tints the translucent glass. -->
+            <Grid x:Name="ShadowHalo" IsHitTestVisible="False" />
+
+            <Border x:Name="IslandShell"
+                    CornerRadius="21"
+                    Background="{DynamicResource IslandSurfaceBrush}"
+                    BorderBrush="{DynamicResource IslandStrokeBrush}"
+                    BorderThickness="1"
+                    SnapsToDevicePixels="True"
+                    RenderTransformOrigin="0.5,0">
+                <Border.RenderTransform>
+                    <TransformGroup>
+                        <ScaleTransform x:Name="ShellScale" ScaleX="1" ScaleY="1" />
+                        <TranslateTransform x:Name="ShellTranslate" />
+                    </TransformGroup>
+                </Border.RenderTransform>
+
+                <Grid>
+                    <Grid x:Name="GlassLayer" IsHitTestVisible="False" Visibility="Collapsed" ClipToBounds="True">
+                        <Grid.Clip>
+                            <RectangleGeometry x:Name="GlassClip" RadiusX="21" RadiusY="21" />
+                        </Grid.Clip>
+                        <Ellipse Width="360" Height="130" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="-80,-46,0,0">
+                            <Ellipse.Fill>
+                                <RadialGradientBrush>
+                                    <GradientStop Color="#30FFFFFF" Offset="0" />
+                                    <GradientStop Color="#00FFFFFF" Offset="1" />
+                                </RadialGradientBrush>
+                            </Ellipse.Fill>
+                        </Ellipse>
+                        <Ellipse Width="440" Height="170" HorizontalAlignment="Right" VerticalAlignment="Bottom" Margin="0,0,-150,-80">
+                            <Ellipse.Fill>
+                                <RadialGradientBrush>
+                                    <GradientStop Color="#16A8D4FF" Offset="0" />
+                                    <GradientStop Color="#00A8D4FF" Offset="1" />
+                                </RadialGradientBrush>
+                            </Ellipse.Fill>
+                        </Ellipse>
+                        <Border VerticalAlignment="Top" Height="3" Margin="24,0,24,0" CornerRadius="2">
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                    <GradientStop Color="#00FFFFFF" Offset="0" />
+                                    <GradientStop Color="#4DFFFFFF" Offset="0.5" />
+                                    <GradientStop Color="#00FFFFFF" Offset="1" />
+                                </LinearGradientBrush>
+                            </Border.Background>
+                        </Border>
+                    </Grid>
+
+                    <Border x:Name="Sheen" CornerRadius="21" IsHitTestVisible="False">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
+                                <GradientStop Color="#18FFFFFF" Offset="0" />
+                                <GradientStop Color="#04FFFFFF" Offset="0.42" />
+                                <GradientStop Color="#00000000" Offset="0.75" />
+                            </LinearGradientBrush>
+                        </Border.Background>
+                    </Border>
+
+                    <ContentControl x:Name="IslandContent"
+                                    Style="{StaticResource IslandContentStyle}"
+                                    Content="{Binding}"
+                                    Focusable="False"
+                                    IsTabStop="False"
+                                    HorizontalContentAlignment="Stretch"
+                                    VerticalContentAlignment="Stretch" />
+                </Grid>
+            </Border>
+        </Grid>
+    </Grid>
+</Window>
